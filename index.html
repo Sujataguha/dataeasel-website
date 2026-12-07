@@ -20,7 +20,7 @@
     html { scroll-behavior: smooth; }
     body { margin: 0; color: var(--ink); background: var(--paper); font-family: "DM Sans", sans-serif; line-height: 1.65; }
     a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+    .wrap { width: min(92%, 1680px); margin: 0 auto; }
     .nav { height: 78px; display: flex; align-items: center; justify-content: space-between; }
     .brand { font: 800 25px Manrope, sans-serif; letter-spacing: -1.2px; color: var(--navy); }
     .brand span { color: var(--blue); }
@@ -53,32 +53,32 @@
     .float-card strong { display:block; color:var(--navy); font:700 15px Manrope; }
     .card-one { top:52px; left:0; }.card-two { bottom:45px; right:0; }
     section { padding:88px 0; }
-    .section-head { max-width:650px; margin-bottom:42px; }
-    h2 { font-size:clamp(32px,4vw,44px); margin:12px 0 15px; }
-    .section-head p { color:var(--muted); margin:0; font-size:16px; }
+    .section-head { max-width:none; width:100%; margin-bottom:38px; }
+    h2 { font-size:clamp(32px,3.6vw,48px); margin:12px 0 15px; max-width:100%; }
+    .section-head p { color:var(--muted); margin:0; font-size:16px; max-width: min(100%, 1420px); }
     .capabilities { background:white; }
 
     .capability-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
-    .capability-row { min-height:218px; display:flex; flex-direction:column; align-items:flex-start; gap:12px; padding:27px 28px 25px; border:1px solid var(--line); border-radius:14px; background:#FBFEFD; }
+    .capability-row { min-height:0; display:flex; flex-direction:column; align-items:flex-start; gap:9px; padding:23px 25px 21px; border:1px solid var(--line); border-radius:14px; background:#FBFEFD; }
     .cap-number { font:800 13px Manrope,sans-serif; color:var(--blue); letter-spacing:1.2px; }
     .cap-content h3 { font-size:21px; margin:0 0 9px; }
-    .cap-content p { color:var(--muted); margin:0 0 13px; font-size:15px; }
-    .cap-tags,.portfolio-tags { color:#168E89; font-size:12px; font-weight:600; letter-spacing:.15px; line-height:1.9; }
+    .cap-content p { color:var(--muted); margin:0 0 8px; font-size:14px; }
+    .cap-tags,.portfolio-tags { color:#168E89; font-size:11.5px; font-weight:600; letter-spacing:.1px; line-height:1.75; }
     .cap-tags span { color:#9AB8B3; padding:0 3px; }
     .cap-arrow { display:none; }
 
     .approach { background:white; }
-    .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
-    .step { border-top:2px solid #dbe5f8; padding-top:18px; }
+    .steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; width:100%; }
+    .step { border-top:2px solid #dbe5f8; padding-top:18px; min-width:0; }
     .step-num { color:var(--blue); font:800 12px Manrope; letter-spacing:1px; }
     .step h3 { margin:10px 0 8px; }.step p { margin:0;color:var(--muted);font-size:13px; }
     .about-band { background:#EAF8F4; color:var(--ink); padding:84px 0; }
-    .about-intro { max-width:850px; margin-bottom:64px; }
-    .about-intro p { color:#526D70; font-size:17px; max-width:790px; margin:0; }
+    .about-intro { max-width:none; width:100%; margin-bottom:54px; }
+    .about-intro p { color:#526D70; font-size:17px; max-width:1500px; width:100%; margin:0; }
     .founder-section { border-top:1px solid rgba(18,59,66,.14); padding-top:54px; }
     .founder-section-label { margin-bottom:28px; }
-    .about-grid { display:grid; grid-template-columns:200px 1fr; gap:48px; align-items:center; }
-    .founder-photo-wrap { position:relative; width:100%; max-width:200px; margin:0 auto; }
+    .about-grid { display:grid; grid-template-columns:200px minmax(0,1fr); gap:42px; align-items:center; }
+    .founder-photo-wrap { position:relative; width:100%; max-width:200px; margin:0; }
     .founder-photo { display:block; width:100%; height:auto; object-fit:contain; border-radius:12px; box-shadow:0 10px 28px rgba(20,60,65,.10); position:relative; z-index:1; }
     .founder-photo-wrap:before { content:none; }
     .about-band h2 { color:var(--navy); margin-top:10px; }.about-band p { color:#526D70; margin:0 0 15px; }
@@ -91,9 +91,10 @@
     footer { background:white; padding:25px 0; border-top:1px solid var(--line); }
     .footer-row { display:flex; justify-content:space-between; align-items:center; color:#8290a5; font-size:12px; }
     .footer-brand { font:800 19px Manrope; color:var(--navy); }.footer-brand span {color:var(--blue);}
-    @media(max-width:900px) { .hero-grid{gap:24px}.about-grid{grid-template-columns:240px 1fr;gap:34px}.steps{grid-template-columns:repeat(2,1fr)} }
+    @media(max-width:1100px) { .wrap{width:min(94%,1680px)} .hero-grid{gap:24px}.about-grid{grid-template-columns:180px minmax(0,1fr);gap:30px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))} .capability-list{gap:14px} }
+    @media(max-width:900px) { .hero-grid{gap:24px}.about-intro p{max-width:100%}.capability-row{padding:22px}.cap-tags{font-size:11px} }
     @media(max-width:640px) {
-      .wrap{width:min(100% - 34px,1120px)} .nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:17px;right:17px;background:white;padding:20px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:17px;z-index:5}.navlinks.open{display:flex}
+      .wrap{width:calc(100% - 34px);max-width:1680px} .nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:17px;right:17px;background:white;padding:20px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:17px;z-index:5}.navlinks.open{display:flex}
       .hero{padding:58px 0 62px}.hero-grid{grid-template-columns:1fr}.hero-copy{font-size:16px}.visual{min-height:0;margin-top:5px}.hero-origami{width:100%;max-width:560px}
       section{padding:65px 0}.steps,.about-grid,.capability-list{grid-template-columns:1fr}.capability-row{min-height:0;padding:23px}.cap-number{font-size:13px}.about-grid{gap:28px}.founder-photo-wrap{max-width:200px}.about-intro{margin-bottom:42px}.founder-section{padding-top:38px}.contact-box{padding:27px;display:block}.contact-box .btn{margin-top:22px}.footer-row{gap:10px;flex-direction:column;align-items:flex-start}
     }
@@ -138,10 +139,10 @@
           <p>We work across the data lifecycle: engineering and operating reliable platforms, applying data science, and activating insights through marketing technology and business intelligence.</p>
         </div>
         <div class="capability-list">
-          <article class="capability-row"><div class="cap-number">01</div><div class="cap-content"><h3>Data Engineering & DataOps</h3><p>Building reliable, scalable data pipelines and operational ecosystems.</p><div class="cap-tags">Data Pipelines <span>·</span> ELT/ETL <span>·</span> Orchestration <span>·</span> Data Quality <span>·</span> Observability</div></div><div class="cap-arrow">↗</div></article>
-          <article class="capability-row"><div class="cap-number">02</div><div class="cap-content"><h3>Data Platforms & Governance</h3><p>Designing modern data architectures and trusted enterprise data environments.</p><div class="cap-tags">Cloud Platforms <span>·</span> Data Architecture <span>·</span> Integration <span>·</span> Governance</div></div><div class="cap-arrow">↗</div></article>
-          <article class="capability-row"><div class="cap-number">03</div><div class="cap-content"><h3>Data Science & AI</h3><p>Turning complex data into predictive intelligence and intelligent applications.</p><div class="cap-tags">Machine Learning <span>·</span> Forecasting <span>·</span> NLP <span>·</span> GenAI <span>·</span> Optimization</div></div><div class="cap-arrow">↗</div></article>
-          <article class="capability-row"><div class="cap-number">04</div><div class="cap-content"><h3>MarTech & Marketing Intelligence</h3><p>Connecting customer data, marketing measurement and growth decisions.</p><div class="cap-tags">CDP <span>·</span> Attribution <span>·</span> Marketing Mix Modeling <span>·</span> Personalization</div></div><div class="cap-arrow">↗</div></article>
+          <article class="capability-row"><div class="cap-number">01</div><div class="cap-content"><h3>Data Engineering & DataOps</h3><p>Building and operating reliable data pipelines, from ingestion and transformation through deployment and monitoring.</p><div class="cap-tags">Data Ingestion <span>·</span> Batch & Streaming <span>·</span> ETL/ELT <span>·</span> Orchestration <span>·</span> Data Quality & Testing <span>·</span> Observability <span>·</span> CI/CD</div></div><div class="cap-arrow">↗</div></article>
+          <article class="capability-row"><div class="cap-number">02</div><div class="cap-content"><h3>Data Platforms & Governance</h3><p>Designing modern, governed data environments that make enterprise information trusted, accessible and usable.</p><div class="cap-tags">Cloud Data Platforms <span>·</span> Warehousing & Lakehouse <span>·</span> Data Architecture <span>·</span> Data Modeling <span>·</span> Integration <span>·</span> Metadata & Lineage <span>·</span> Governance & Security</div></div><div class="cap-arrow">↗</div></article>
+          <article class="capability-row"><div class="cap-number">03</div><div class="cap-content"><h3>Data Science & AI</h3><p>Applying statistical methods and intelligent models to predict outcomes, optimize decisions and build AI-enabled solutions.</p><div class="cap-tags">Statistical Modeling <span>·</span> Machine Learning <span>·</span> Predictive Analytics <span>·</span> Forecasting <span>·</span> NLP <span>·</span> Generative AI & RAG <span>·</span> Optimization</div></div><div class="cap-arrow">↗</div></article>
+          <article class="capability-row"><div class="cap-number">04</div><div class="cap-content"><h3>MarTech & Marketing Intelligence</h3><p>Connecting customer data, marketing technology and measurement to improve acquisition, engagement and growth decisions.</p><div class="cap-tags">Customer Data Platforms <span>·</span> Customer Analytics <span>·</span> Identity Resolution <span>·</span> Multi-Touch Attribution <span>·</span> Marketing Mix Modeling <span>·</span> Personalization & Experimentation</div></div><div class="cap-arrow">↗</div></article>
         </div>
       </div>
     </section>

@@ -1,17 +1,18 @@
-# DataEasel One-Page Website
+# DataEasel Website
 
-A responsive one-page website for DataEasel.
+A responsive, single-page website for DataEasel.
 
 ## Files
-- `index.html` — website page
-- `assets/origami-hero-transparent.png` — original origami crane artwork with its pale background made transparent
-- `assets/origami-hero.png` — untouched original crane image
-- `assets/sujata-guha.png` — original founder photograph, including its original studio background
+- `index.html` — website source
+- `assets/` — supplied founder portrait and origami artwork
+
+## Preview
+Open `index.html` in a browser.
 
 ## Publish with GitHub Pages
-1. Upload the contents of this folder to the root of the `dataeasel-website` repository.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
-4. GitHub Pages will publish the site at your repository's Pages URL.
+1. Upload the contents of this folder to the root of your GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select `main` and `/ (root)`, then save.
 
-The contact link uses `hello.sujataguha@gmail.com`; the founder LinkedIn link points to `https://www.linkedin.com/in/sujataguha-analytics/`.
+The page uses Google Fonts when online and falls back to system sans-serif fonts if they are unavailable. The founder photograph retains its original background. The supplied origami crane artwork is used as provided; no replacement images are generated.

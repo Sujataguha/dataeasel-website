@@ -24,3 +24,15 @@ You can connect a custom domain later. The Google Fonts are loaded online; if un
 
 ## Version 3 update
 The refreshed version leads with Data Engineering & DataOps, Data Platforms & Governance, Data Science & AI, and MarTech & Marketing Intelligence. The project showcase is reorganized around connected solution areas and uses anonymized project descriptions. The visual palette is aqua-forward with deep teal and soft mint accents.
+
+
+## Version 4 — Origami identity and founder profile
+- Added the supplied founder photograph as `assets/sujata-guha.png`.
+- Replaced the abstract hero orb with aqua origami crane artwork at `assets/origami-hero.png`.
+- Reworked capability icons and project-card artwork into folded-paper motifs.
+- Added a founder profile section and title-cased navigation/section headings.
+- Keep the `assets` folder intact when publishing; the page references both images from it.
+
+
+## Latest design revision
+This version uses the exact user-supplied origami crane and founder portrait files in `assets/`. No replacement portraits or generated artwork are used. Capabilities and selected work use typography-led editorial layouts; the selected work section has no case-study calls to action and omits the forecast-turnaround percentage. DataEasel is positioned as a boutique data and technology consulting firm combining strategy, architecture and hands-on delivery.

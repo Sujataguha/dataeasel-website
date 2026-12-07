@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DataEasel, a boutique consulting firm, helps organizations build dependable data foundations through data engineering, DataOps, data platforms, data science, AI and MarTech.">
+  <meta name="theme-color" content="#123B42">
+  <title>DataEasel | Where Data Takes Shape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #123B42; --blue: #00A6A6; --blue2: #56D8C7;
+      --ink: #18363A; --muted: #627A7C; --line: #DCEBE8;
+      --paper: #F8FCFA; --pale: #E4F8F5; --white: #fff;
+      --shadow: 0 20px 60px rgba(20,42,82,.10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: "DM Sans", sans-serif; line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(92%, 1680px); margin: 0 auto; }
+    .nav { height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .brand { font: 800 25px Manrope, sans-serif; letter-spacing: -1.2px; color: var(--navy); }
+    .brand span { color: var(--blue); }
+    .navlinks { display: flex; gap: 32px; align-items: center; color: #536078; font-size: 14px; font-weight: 600; }
+    .navlinks a:hover { color: var(--blue); }
+    .nav-cta, .btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 700; transition: .2s ease; }
+    .nav-cta { padding: 11px 17px; background: var(--navy); color: white; }
+    .nav-cta:hover, .btn-primary:hover { background: #176B68; transform: translateY(-1px); }
+    .menu { display:none; border:0; background:none; color:var(--navy); font-size:25px; }
+    .hero { padding: 72px 0 82px; overflow:hidden; position:relative; }
+    .hero-grid { display:grid; grid-template-columns: .94fr 1.06fr; gap:26px; align-items:center; }
+    .eyebrow { color:var(--blue); text-transform:uppercase; letter-spacing:2px; font-size:11px; font-weight:800; }
+    h1,h2,h3 { font-family:Manrope,sans-serif; color:var(--navy); line-height:1.15; letter-spacing:-1.3px; }
+    h1 { font-size:clamp(42px,4.7vw,60px); margin:18px 0 22px; max-width:620px; }
+    h1 span { color:var(--blue); }
+    .hero-copy { color:var(--muted); font-size:18px; max-width:550px; margin:0 0 30px; }
+    .actions { display:flex; gap:13px; flex-wrap:wrap; }
+    .btn { padding:14px 20px; font-size:14px; }
+    .btn-primary { background:var(--blue); color:white; box-shadow:0 8px 20px rgba(40,100,232,.2); }
+    .btn-secondary { border:1px solid #d8dfeb; color:var(--navy); background:white; }
+    .btn-secondary:hover { border-color:var(--blue); color:var(--blue); }
+    .visual { min-height:340px; position:relative; display:flex; align-items:center; justify-content:center; overflow:visible; }
+    .hero-origami { width:112%; max-width:760px; height:auto; object-fit:contain; display:block; margin:0 0 0 -3%; mix-blend-mode:normal; }
+    .orb { width:310px; height:310px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff 0 5%,#D9F5EF 25%,#69D8C8 58%,#00A6A6 100%); box-shadow:inset -18px -22px 40px rgba(16,29,53,.14),0 35px 70px rgba(0,166,166,.20); position:relative; }
+    .orb:before,.orb:after { content:""; position:absolute; border:1px solid rgba(0,166,166,.24); border-radius:50%; inset:-35px; transform:rotate(-25deg) scaleY(.48); }
+    .orb:after { inset:-65px; transform:rotate(38deg) scaleY(.5); border-color:rgba(0,166,166,.17); }
+    .orbit-dot { position:absolute; width:13px;height:13px;border-radius:50%;background:#00A6A6; box-shadow:0 0 0 7px rgba(0,166,166,.12); }
+    .dot-a { top:54px; right:55px; }.dot-b { bottom:60px; left:45px; background:#6e9aff; }
+    .float-card { position:absolute; background:rgba(255,255,255,.92); border:1px solid #edf1f8; box-shadow:var(--shadow); border-radius:13px; padding:13px 16px; font-size:12px; color:#617089; backdrop-filter:blur(8px); }
+    .float-card strong { display:block; color:var(--navy); font:700 15px Manrope; }
+    .card-one { top:52px; left:0; }.card-two { bottom:45px; right:0; }
+    section { padding:88px 0; }
+    .section-head { max-width:none; width:100%; margin-bottom:38px; }
+    h2 { font-size:clamp(32px,3.6vw,48px); margin:12px 0 15px; max-width:100%; }
+    .section-head p { color:var(--muted); margin:0; font-size:16px; max-width: min(100%, 1420px); }
+    .capabilities { background:white; }
+
+    .capability-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .capability-row { min-height:0; display:flex; flex-direction:column; align-items:flex-start; gap:9px; padding:23px 25px 21px; border:1px solid var(--line); border-radius:14px; background:#FBFEFD; }
+    .cap-number { font:800 13px Manrope,sans-serif; color:var(--blue); letter-spacing:1.2px; }
+    .cap-content h3 { font-size:21px; margin:0 0 9px; }
+    .cap-content p { color:var(--muted); margin:0 0 8px; font-size:14px; }
+    .cap-tags,.portfolio-tags { color:#168E89; font-size:11.5px; font-weight:600; letter-spacing:.1px; line-height:1.75; }
+    .cap-tags span { color:#9AB8B3; padding:0 3px; }
+    .cap-arrow { display:none; }
+
+    .approach { background:white; }
+    .steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; width:100%; }
+    .step { border-top:2px solid #dbe5f8; padding-top:18px; min-width:0; }
+    .step-num { color:var(--blue); font:800 12px Manrope; letter-spacing:1px; }
+    .step h3 { margin:10px 0 8px; }.step p { margin:0;color:var(--muted);font-size:13px; }
+    .about-band { background:#EAF8F4; color:var(--ink); padding:84px 0; }
+    .about-intro { max-width:none; width:100%; margin-bottom:54px; }
+    .about-intro p { color:#526D70; font-size:17px; max-width:1500px; width:100%; margin:0; }
+    .founder-section { border-top:1px solid rgba(18,59,66,.14); padding-top:54px; }
+    .founder-section-label { margin-bottom:28px; }
+    .about-grid { display:grid; grid-template-columns:200px minmax(0,1fr); gap:42px; align-items:center; }
+    .founder-photo-wrap { position:relative; width:100%; max-width:200px; margin:0; }
+    .founder-photo { display:block; width:100%; height:auto; object-fit:contain; border-radius:12px; box-shadow:0 10px 28px rgba(20,60,65,.10); position:relative; z-index:1; }
+    .founder-photo-wrap:before { content:none; }
+    .about-band h2 { color:var(--navy); margin-top:10px; }.about-band p { color:#526D70; margin:0 0 15px; }
+    .founder-role { color:#009F9A !important; font-weight:700; margin-bottom:20px !important; }
+    .founder-link { display:inline-flex; margin-top:8px; color:#007F7B; font-weight:700; border-bottom:1px solid #56D8C7; padding-bottom:3px; }
+
+    .contact { background:#F0F8F6; }
+    .contact-box { background:white; border:1px solid var(--line); border-radius:18px; padding:42px; display:flex; justify-content:space-between; align-items:center; gap:35px; }
+    .contact-box h2 { margin:8px 0 12px; }.contact-box p { color:var(--muted); margin:0; max-width:560px; }
+    footer { background:white; padding:25px 0; border-top:1px solid var(--line); }
+    .footer-row { display:flex; justify-content:space-between; align-items:center; color:#8290a5; font-size:12px; }
+    .footer-brand { font:800 19px Manrope; color:var(--navy); }.footer-brand span {color:var(--blue);}
+    @media(max-width:1100px) { .wrap{width:min(94%,1680px)} .hero-grid{gap:24px}.about-grid{grid-template-columns:180px minmax(0,1fr);gap:30px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))} .capability-list{gap:14px} }
+    @media(max-width:900px) { .hero-grid{gap:24px}.about-intro p{max-width:100%}.capability-row{padding:22px}.cap-tags{font-size:11px} }
+    @media(max-width:640px) {
+      .wrap{width:calc(100% - 34px);max-width:1680px} .nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:17px;right:17px;background:white;padding:20px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:17px;z-index:5}.navlinks.open{display:flex}
+      .hero{padding:58px 0 62px}.hero-grid{grid-template-columns:1fr}.hero-copy{font-size:16px}.visual{min-height:0;margin-top:5px}.hero-origami{width:100%;max-width:560px}
+      section{padding:65px 0}.steps,.about-grid,.capability-list{grid-template-columns:1fr}.capability-row{min-height:0;padding:23px}.cap-number{font-size:13px}.about-grid{gap:28px}.founder-photo-wrap{max-width:200px}.about-intro{margin-bottom:42px}.founder-section{padding-top:38px}.contact-box{padding:27px;display:block}.contact-box .btn{margin-top:22px}.footer-row{gap:10px;flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home" aria-label="DataEasel home">Data<span>Easel</span></a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#capabilities" onclick="closeMenu()">Capabilities</a>
+      <a href="#approach" onclick="closeMenu()">How We Work</a>
+      <a href="#about" onclick="closeMenu()">About Us</a>
+      <a class="nav-cta" href="#contact" onclick="closeMenu()">Let's Talk ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Data Engineering · DataOps · Data Science · MarTech</div>
+          <h1>Where Data Takes Shape. <span>From Foundations To Intelligence.</span></h1>
+          <p class="hero-copy">DataEasel is a boutique data and technology consulting firm combining strategic thinking, deep technical expertise and hands-on delivery. We help organizations build dependable data foundations and turn complex challenges into intelligent, scalable solutions.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#capabilities">Explore Our Capabilities <span aria-hidden="true">&nbsp;→</span></a>
+            <a class="btn btn-secondary" href="#contact">Discuss A Business Challenge</a>
+          </div>
+        </div>
+        <div class="visual">
+          <img class="hero-origami" src="assets/origami-hero-transparent.png" alt="Origami crane over layered aqua and ivory paper waves">
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Our Capabilities</div>
+          <h2>From Dependable Data Foundations To Intelligent Business Outcomes.</h2>
+          <p>We work across the data lifecycle: engineering and operating reliable platforms, applying data science, and activating insights through marketing technology and business intelligence.</p>
+        </div>
+        <div class="capability-list">
+          <article class="capability-row"><div class="cap-number">01</div><div class="cap-content"><h3>Data Engineering & DataOps</h3><p>Building and operating reliable data pipelines, from ingestion and transformation through deployment and monitoring.</p><div class="cap-tags">Data Ingestion <span>·</span> Batch & Streaming <span>·</span> ETL/ELT <span>·</span> Orchestration <span>·</span> Data Quality & Testing <span>·</span> Observability <span>·</span> CI/CD</div></div><div class="cap-arrow">↗</div></article>
+          <article class="capability-row"><div class="cap-number">02</div><div class="cap-content"><h3>Data Platforms & Governance</h3><p>Designing modern, governed data environments that make enterprise information trusted, accessible and usable.</p><div class="cap-tags">Cloud Data Platforms <span>·</span> Warehousing & Lakehouse <span>·</span> Data Architecture <span>·</span> Data Modeling <span>·</span> Integration <span>·</span> Metadata & Lineage <span>·</span> Governance & Security</div></div><div class="cap-arrow">↗</div></article>
+          <article class="capability-row"><div class="cap-number">03</div><div class="cap-content"><h3>Data Science & AI</h3><p>Applying statistical methods and intelligent models to predict outcomes, optimize decisions and build AI-enabled solutions.</p><div class="cap-tags">Statistical Modeling <span>·</span> Machine Learning <span>·</span> Predictive Analytics <span>·</span> Forecasting <span>·</span> NLP <span>·</span> Generative AI & RAG <span>·</span> Optimization</div></div><div class="cap-arrow">↗</div></article>
+          <article class="capability-row"><div class="cap-number">04</div><div class="cap-content"><h3>MarTech & Marketing Intelligence</h3><p>Connecting customer data, marketing technology and measurement to improve acquisition, engagement and growth decisions.</p><div class="cap-tags">Customer Data Platforms <span>·</span> Customer Analytics <span>·</span> Identity Resolution <span>·</span> Multi-Touch Attribution <span>·</span> Marketing Mix Modeling <span>·</span> Personalization & Experimentation</div></div><div class="cap-arrow">↗</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">How We Work</div>
+          <h2>From Business Challenge To Business Value.</h2>
+          <p>A boutique consulting approach that brings business understanding, solution architecture and hands-on delivery together—from the first question to adoption.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="step-num">01 / UNDERSTAND</div><h3>Understand The Challenge</h3><p>Understand the business context, ask the right questions and define the problem worth solving.</p></div>
+          <div class="step"><div class="step-num">02 / ARCHITECT</div><h3>Architect The Approach</h3><p>Develop the data, analytical and technology approach aligned to your goals.</p></div>
+          <div class="step"><div class="step-num">03 / BUILD</div><h3>Build The Solution</h3><p>Build practical solutions with the right balance of rigor, speed and scalability.</p></div>
+          <div class="step"><div class="step-num">04 / ENABLE</div><h3>Enable Lasting Value</h3><p>Help teams use the outputs, embed new ways of working and realize business value.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="wrap">
+        <div class="about-intro">
+          <div class="eyebrow">About Us</div>
+          <h2>Strategy, Technical Depth And Delivery—Working As One.</h2>
+          <p>DataEasel is a boutique data and technology consulting firm that brings business understanding, solution architecture and hands-on execution together. We work across data engineering, DataOps, modern data platforms, data science, AI and MarTech—helping organizations make sense of complex challenges and build solutions that are practical, scalable and fit for purpose.</p>
+        </div>
+        <div class="founder-section" id="founder">
+          <div class="founder-section-label">
+            <div class="eyebrow">Meet The Founder</div>
+            <h2>Technology Depth. Business Perspective. Enterprise Leadership.</h2>
+          </div>
+          <div class="about-grid">
+            <div class="founder-photo-wrap">
+              <img class="founder-photo" src="assets/sujata-guha.png" alt="Sujata Guha, Founder of DataEasel">
+            </div>
+            <div>
+              <h3 style="font-size:25px;margin:0 0 6px">Sujata Guha</h3>
+              <p class="founder-role">Founder & Principal Consultant, DataEasel</p>
+              <p>With 18+ years of experience across data, analytics and technology, Sujata brings together enterprise technology leadership and a practical understanding of business challenges. Her experience spans data engineering, data platforms, business intelligence, data science, AI/ML and marketing technology.</p>
+              <p>She has led complex, multi-disciplinary delivery portfolios and teams, built global marketing analytics capabilities, and helped organizations turn fragmented data and complex business questions into scalable platforms and actionable intelligence.</p>
+              <p>Through DataEasel, she brings together strategic perspective and hands-on technical delivery to help organizations modernize how they engineer, manage and activate data.</p>
+              <a class="founder-link" href="https://www.linkedin.com/in/sujataguha-analytics/" target="_blank" rel="noopener noreferrer">Connect On LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-box">
+          <div><div class="eyebrow">Start A Conversation</div><h2>Have A Business Challenge?</h2><p>Tell us what you're trying to solve. Let's explore how data, analytics and AI can help you move forward.</p></div>
+          
+          <a class="btn btn-primary" href="mailto:hello.sujataguha@gmail.com?subject=Business%20enquiry%20-%20DataEasel">Get In Touch ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><div class="footer-brand">Data<span>Easel</span></div><div>Data. Intelligence. Impact.</div><div>© <span id="year"></span> DataEasel</div></div></footer>
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navlinks');
+      const btn = document.querySelector('.menu');
+      nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', nav.classList.contains('open'));
+    }
+    function closeMenu() {
+      document.getElementById('navlinks').classList.remove('open');
+      document.querySelector('.menu').setAttribute('aria-expanded', 'false');
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

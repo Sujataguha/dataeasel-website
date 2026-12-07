@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DataEasel helps businesses solve complex challenges through data strategy, advanced analytics and AI-powered intelligence.">
+  <meta name="theme-color" content="#101d35">
+  <title>DataEasel | Data. Intelligence. Impact.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #101d35; --blue: #2864e8; --blue2: #5d8cff;
+      --ink: #18243a; --muted: #68758a; --line: #e7ebf2;
+      --paper: #fbfcfe; --pale: #edf3ff; --white: #fff;
+      --shadow: 0 20px 60px rgba(20,42,82,.10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: "DM Sans", sans-serif; line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+    .nav { height: 78px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { font: 800 25px Manrope, sans-serif; letter-spacing: -1.2px; color: var(--navy); }
+    .brand span { color: var(--blue); }
+    .navlinks { display: flex; gap: 32px; align-items: center; color: #536078; font-size: 14px; font-weight: 600; }
+    .navlinks a:hover { color: var(--blue); }
+    .nav-cta, .btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 700; transition: .2s ease; }
+    .nav-cta { padding: 11px 17px; background: var(--navy); color: white; }
+    .nav-cta:hover, .btn-primary:hover { background: #203b69; transform: translateY(-1px); }
+    .menu { display:none; border:0; background:none; color:var(--navy); font-size:25px; }
+    .hero { padding: 88px 0 94px; overflow:hidden; position:relative; }
+    .hero-grid { display:grid; grid-template-columns: 1.05fr .95fr; gap:56px; align-items:center; }
+    .eyebrow { color:var(--blue); text-transform:uppercase; letter-spacing:2px; font-size:11px; font-weight:800; }
+    h1,h2,h3 { font-family:Manrope,sans-serif; color:var(--navy); line-height:1.15; letter-spacing:-1.3px; }
+    h1 { font-size:clamp(42px,5.2vw,66px); margin:18px 0 22px; max-width:650px; }
+    h1 span { color:var(--blue); }
+    .hero-copy { color:var(--muted); font-size:18px; max-width:550px; margin:0 0 30px; }
+    .actions { display:flex; gap:13px; flex-wrap:wrap; }
+    .btn { padding:14px 20px; font-size:14px; }
+    .btn-primary { background:var(--blue); color:white; box-shadow:0 8px 20px rgba(40,100,232,.2); }
+    .btn-secondary { border:1px solid #d8dfeb; color:var(--navy); background:white; }
+    .btn-secondary:hover { border-color:var(--blue); color:var(--blue); }
+    .visual { min-height:390px; position:relative; display:grid; place-items:center; }
+    .orb { width:310px; height:310px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff 0 5%,#dce8ff 25%,#8eb1ff 58%,#2864e8 100%); box-shadow:inset -18px -22px 40px rgba(16,29,53,.14),0 35px 70px rgba(40,100,232,.20); position:relative; }
+    .orb:before,.orb:after { content:""; position:absolute; border:1px solid rgba(40,100,232,.24); border-radius:50%; inset:-35px; transform:rotate(-25deg) scaleY(.48); }
+    .orb:after { inset:-65px; transform:rotate(38deg) scaleY(.5); border-color:rgba(40,100,232,.16); }
+    .orbit-dot { position:absolute; width:13px;height:13px;border-radius:50%;background:#2864e8; box-shadow:0 0 0 7px rgba(40,100,232,.10); }
+    .dot-a { top:54px; right:55px; }.dot-b { bottom:60px; left:45px; background:#6e9aff; }
+    .float-card { position:absolute; background:rgba(255,255,255,.92); border:1px solid #edf1f8; box-shadow:var(--shadow); border-radius:13px; padding:13px 16px; font-size:12px; color:#617089; backdrop-filter:blur(8px); }
+    .float-card strong { display:block; color:var(--navy); font:700 15px Manrope; }
+    .card-one { top:52px; left:0; }.card-two { bottom:45px; right:0; }
+    section { padding:88px 0; }
+    .section-head { max-width:650px; margin-bottom:42px; }
+    h2 { font-size:clamp(32px,4vw,44px); margin:12px 0 15px; }
+    .section-head p { color:var(--muted); margin:0; font-size:16px; }
+    .capabilities { background:white; }
+    .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .cap-card { border:1px solid var(--line); border-radius:13px; padding:25px 21px; min-height:245px; background:white; transition:.2s; }
+    .cap-card:hover { transform:translateY(-4px); box-shadow:var(--shadow); border-color:#d5e1fb; }
+    .icon { width:43px;height:43px;display:grid;place-items:center;border-radius:11px;background:var(--pale);color:var(--blue);font-size:21px;margin-bottom:22px; }
+    h3 { font-size:18px; letter-spacing:-.4px; margin:0 0 10px; }
+    .cap-card p { font-size:13px; color:var(--muted); margin:0; }
+    .work { background:#f5f7fb; }
+    .work-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .work-card { background:white; border:1px solid var(--line); border-radius:13px; overflow:hidden; }
+    .work-art { height:145px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#eaf1ff,#d7e4ff); position:relative; overflow:hidden; }
+    .work-art:before { content:""; position:absolute; width:190px;height:190px;border:1px solid rgba(40,100,232,.23);border-radius:50%; }
+    .work-art:after { content:""; position:absolute; width:120px;height:120px;border:1px solid rgba(40,100,232,.25);border-radius:50%; transform:translate(34px,-18px); }
+    .art-symbol { font-size:38px; color:var(--blue); z-index:1; font-weight:700; }
+    .work-body { padding:21px; }.work-body p { margin:0;color:var(--muted);font-size:13px; }
+    .work-body h3 { margin-bottom:8px; }
+    .approach { background:white; }
+    .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+    .step { border-top:2px solid #dbe5f8; padding-top:18px; }
+    .step-num { color:var(--blue); font:800 12px Manrope; letter-spacing:1px; }
+    .step h3 { margin:10px 0 8px; }.step p { margin:0;color:var(--muted);font-size:13px; }
+    .about-band { background:var(--navy); color:white; padding:64px 0; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
+    .about-band h2 { color:white; margin-top:10px; }.about-band p { color:#c5d0e1; margin:0; }
+    .proof { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    .proof-item { border:1px solid rgba(255,255,255,.17); border-radius:12px; padding:18px; }
+    .proof-item strong { display:block; font:800 26px Manrope; color:white; }.proof-item span { color:#b8c7dc; font-size:12px; }
+    .contact { background:#f5f7fb; }
+    .contact-box { background:white; border:1px solid var(--line); border-radius:18px; padding:42px; display:flex; justify-content:space-between; align-items:center; gap:35px; }
+    .contact-box h2 { margin:8px 0 12px; }.contact-box p { color:var(--muted); margin:0; max-width:560px; }
+    footer { background:white; padding:25px 0; border-top:1px solid var(--line); }
+    .footer-row { display:flex; justify-content:space-between; align-items:center; color:#8290a5; font-size:12px; }
+    .footer-brand { font:800 19px Manrope; color:var(--navy); }.footer-brand span {color:var(--blue);}
+    @media(max-width:900px) { .hero-grid{gap:20px}.cards{grid-template-columns:repeat(2,1fr)}.work-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)} }
+    @media(max-width:640px) {
+      .wrap{width:min(100% - 34px,1120px)} .nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:17px;right:17px;background:white;padding:20px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:17px;z-index:5}.navlinks.open{display:flex}
+      .hero{padding:58px 0 62px}.hero-grid{grid-template-columns:1fr}.hero-copy{font-size:16px}.visual{min-height:300px;margin-top:5px}.orb{width:220px;height:220px}.card-one{left:0;top:28px}.card-two{right:0;bottom:25px}
+      section{padding:65px 0}.cards,.work-grid,.steps,.about-grid{grid-template-columns:1fr}.cap-card{min-height:auto}.about-grid{gap:28px}.contact-box{padding:27px;display:block}.contact-box .btn{margin-top:22px}.footer-row{gap:10px;flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home" aria-label="DataEasel home">Data<span>Easel</span></a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#capabilities" onclick="closeMenu()">Capabilities</a>
+      <a href="#work" onclick="closeMenu()">Our work</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a class="nav-cta" href="#contact" onclick="closeMenu()">Let's talk ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Data · Intelligence · Impact</div>
+          <h1>Turning data into intelligence. <span>Intelligence into impact.</span></h1>
+          <p class="hero-copy">We help businesses solve complex challenges through data strategy, advanced analytics and AI-powered intelligence.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#capabilities">Explore what we do <span aria-hidden="true">&nbsp;→</span></a>
+            <a class="btn btn-secondary" href="#contact">Discuss a business challenge</a>
+          </div>
+        </div>
+        <div class="visual" aria-label="Abstract data intelligence illustration">
+          <div class="orb"><i class="orbit-dot dot-a"></i><i class="orbit-dot dot-b"></i></div>
+          <div class="float-card card-one"><strong>Data → Insight</strong>Clarity from complexity</div>
+          <div class="float-card card-two"><strong>Insight → Impact</strong>Decisions that move business</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Our capabilities</div>
+          <h2>Bringing strategy, data and technology together.</h2>
+          <p>From building trusted data foundations to creating intelligent solutions, we connect the dots between business questions and measurable outcomes.</p>
+        </div>
+        <div class="cards">
+          <article class="cap-card"><div class="icon">▤</div><h3>Data Strategy & Engineering</h3><p>Data architecture, platform modernization, integration, engineering, quality and governance.</p></article>
+          <article class="cap-card"><div class="icon">✳</div><h3>AI & Intelligent Systems</h3><p>Generative AI, retrieval-augmented applications, predictive intelligence and AI-enabled workflows.</p></article>
+          <article class="cap-card"><div class="icon">⌁</div><h3>Advanced Analytics</h3><p>Business intelligence, forecasting, customer analytics, optimization and decision support.</p></article>
+          <article class="cap-card"><div class="icon">◎</div><h3>Marketing & Growth Intelligence</h3><p>Marketing effectiveness, attribution, segmentation, personalization and customer growth strategy.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Selected work</div>
+          <h2>Solving meaningful business problems.</h2>
+          <p>A snapshot of the challenges and solution areas we work across.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card"><div class="work-art"><span class="art-symbol">◉</span></div><div class="work-body"><h3>Content Intelligence</h3><p>Using data and personalization to improve content discovery and audience engagement.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">⌁</span></div><div class="work-body"><h3>Marketing Effectiveness</h3><p>Connecting marketing investment to outcomes through measurement and optimization.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">▦</span></div><div class="work-body"><h3>Customer Data Platforms</h3><p>Creating connected customer views to support smarter engagement and activation.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">↗</span></div><div class="work-body"><h3>Demand Forecasting</h3><p>Applying analytical models to strengthen planning and operational decisions.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">⌘</span></div><div class="work-body"><h3>Data Modernization</h3><p>Designing scalable data foundations that make information more accessible and useful.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">✳</span></div><div class="work-body"><h3>AI-powered Intelligence</h3><p>Turning business information into useful insights with intelligent applications.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">How we work</div>
+          <h2>From business challenge to business value.</h2>
+          <p>A collaborative, outcome-focused approach that starts with understanding the problem—not assuming the solution.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="step-num">01 / UNDERSTAND</div><h3>Listen & frame</h3><p>Understand the business context, ask the right questions and define the problem worth solving.</p></div>
+          <div class="step"><div class="step-num">02 / ARCHITECT</div><h3>Shape the solution</h3><p>Develop the data, analytical and technology approach aligned to your goals.</p></div>
+          <div class="step"><div class="step-num">03 / BUILD</div><h3>Make it work</h3><p>Build practical solutions with the right balance of rigor, speed and scalability.</p></div>
+          <div class="step"><div class="step-num">04 / ENABLE</div><h3>Drive adoption</h3><p>Help teams use the outputs, embed new ways of working and realize business value.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="wrap about-grid">
+        <div><div class="eyebrow" style="color:#8fb2ff">About DataEasel</div><h2>Independent thinking. Enterprise experience. Practical outcomes.</h2><p>DataEasel is a data, analytics and AI consulting practice helping organizations make better decisions and build smarter capabilities. We bring together business understanding, analytical depth and technology execution to solve problems that matter.</p></div>
+        <div class="proof">
+          <div class="proof-item"><strong>18+</strong><span>Years of industry experience</span></div>
+          <div class="proof-item"><strong>250+</strong><span>Experiments led across digital properties</span></div>
+          <div class="proof-item"><strong>Global</strong><span>Enterprise and cross-market experience</span></div>
+          <div class="proof-item"><strong>End-to-end</strong><span>Strategy through implementation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-box">
+          <div><div class="eyebrow">Start a conversation</div><h2>Have a business challenge?</h2><p>Tell us what you're trying to solve. Let's explore how data, analytics and AI can help you move forward.</p></div>
+          <!-- Replace YOUR_EMAIL below with the email address you want clients to contact. -->
+          <a class="btn btn-primary" href="mailto:hello.sujataguha@gmail.com?subject=Business%20enquiry%20-%20DataEasel">Get in touch ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><div class="footer-brand">Data<span>Easel</span></div><div>Data. Intelligence. Impact.</div><div>© <span id="year"></span> DataEasel</div></div></footer>
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navlinks');
+      const btn = document.querySelector('.menu');
+      nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', nav.classList.contains('open'));
+    }
+    function closeMenu() {
+      document.getElementById('navlinks').classList.remove('open');
+      document.querySelector('.menu').setAttribute('aria-expanded', 'false');
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

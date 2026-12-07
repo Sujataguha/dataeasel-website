@@ -30,11 +30,11 @@
     .nav-cta { padding: 11px 17px; background: var(--navy); color: white; }
     .nav-cta:hover, .btn-primary:hover { background: #176B68; transform: translateY(-1px); }
     .menu { display:none; border:0; background:none; color:var(--navy); font-size:25px; }
-    .hero { padding: 88px 0 94px; overflow:hidden; position:relative; }
-    .hero-grid { display:grid; grid-template-columns: .95fr 1.15fr; gap:28px; align-items:center; }
+    .hero { padding: 72px 0 82px; overflow:hidden; position:relative; }
+    .hero-grid { display:grid; grid-template-columns: .94fr 1.06fr; gap:26px; align-items:center; }
     .eyebrow { color:var(--blue); text-transform:uppercase; letter-spacing:2px; font-size:11px; font-weight:800; }
     h1,h2,h3 { font-family:Manrope,sans-serif; color:var(--navy); line-height:1.15; letter-spacing:-1.3px; }
-    h1 { font-size:clamp(42px,5.2vw,66px); margin:18px 0 22px; max-width:650px; }
+    h1 { font-size:clamp(42px,4.7vw,60px); margin:18px 0 22px; max-width:620px; }
     h1 span { color:var(--blue); }
     .hero-copy { color:var(--muted); font-size:18px; max-width:550px; margin:0 0 30px; }
     .actions { display:flex; gap:13px; flex-wrap:wrap; }
@@ -42,8 +42,8 @@
     .btn-primary { background:var(--blue); color:white; box-shadow:0 8px 20px rgba(40,100,232,.2); }
     .btn-secondary { border:1px solid #d8dfeb; color:var(--navy); background:white; }
     .btn-secondary:hover { border-color:var(--blue); color:var(--blue); }
-    .visual { min-height:440px; position:relative; display:flex; align-items:center; justify-content:center; overflow:visible; }
-    .hero-origami { width:125%; max-width:none; height:auto; max-height:none; object-fit:contain; display:block; margin-left:-12%; mix-blend-mode:multiply; }
+    .visual { min-height:340px; position:relative; display:flex; align-items:center; justify-content:center; overflow:visible; }
+    .hero-origami { width:112%; max-width:760px; height:auto; object-fit:contain; display:block; margin:0 0 0 -3%; mix-blend-mode:normal; }
     .orb { width:310px; height:310px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff 0 5%,#D9F5EF 25%,#69D8C8 58%,#00A6A6 100%); box-shadow:inset -18px -22px 40px rgba(16,29,53,.14),0 35px 70px rgba(0,166,166,.20); position:relative; }
     .orb:before,.orb:after { content:""; position:absolute; border:1px solid rgba(0,166,166,.24); border-radius:50%; inset:-35px; transform:rotate(-25deg) scaleY(.48); }
     .orb:after { inset:-65px; transform:rotate(38deg) scaleY(.5); border-color:rgba(0,166,166,.17); }
@@ -58,14 +58,14 @@
     .section-head p { color:var(--muted); margin:0; font-size:16px; }
     .capabilities { background:white; }
 
-    .capability-list { border-top:1px solid var(--line); }
-    .capability-row { display:grid; grid-template-columns:76px 1fr 30px; gap:22px; align-items:start; padding:27px 0; border-bottom:1px solid var(--line); }
-    .cap-number { font:800 25px Manrope,sans-serif; color:var(--blue); letter-spacing:-1px; }
-    .cap-content h3 { font-size:21px; margin:0 0 7px; }
-    .cap-content p { color:var(--muted); margin:0 0 8px; font-size:15px; }
-    .cap-tags,.portfolio-tags { color:#168E89; font-size:12px; font-weight:600; letter-spacing:.15px; }
+    .capability-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .capability-row { min-height:218px; display:flex; flex-direction:column; align-items:flex-start; gap:12px; padding:27px 28px 25px; border:1px solid var(--line); border-radius:14px; background:#FBFEFD; }
+    .cap-number { font:800 13px Manrope,sans-serif; color:var(--blue); letter-spacing:1.2px; }
+    .cap-content h3 { font-size:21px; margin:0 0 9px; }
+    .cap-content p { color:var(--muted); margin:0 0 13px; font-size:15px; }
+    .cap-tags,.portfolio-tags { color:#168E89; font-size:12px; font-weight:600; letter-spacing:.15px; line-height:1.9; }
     .cap-tags span { color:#9AB8B3; padding:0 3px; }
-    .cap-arrow { color:var(--blue); font-size:21px; }
+    .cap-arrow { display:none; }
 
     .approach { background:white; }
     .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
@@ -77,10 +77,10 @@
     .about-intro p { color:#526D70; font-size:17px; max-width:790px; margin:0; }
     .founder-section { border-top:1px solid rgba(18,59,66,.14); padding-top:54px; }
     .founder-section-label { margin-bottom:28px; }
-    .about-grid { display:grid; grid-template-columns:.78fr 1.22fr; gap:58px; align-items:center; }
-    .founder-photo-wrap { position:relative; max-width:390px; }
-    .founder-photo { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:center 28%; border-radius:18px; box-shadow:0 24px 55px rgba(18,59,66,.16); position:relative; z-index:1; }
-    .founder-photo-wrap:before { content:""; position:absolute; inset:18px -18px -18px 18px; border:2px solid #56D8C7; border-radius:18px; }
+    .about-grid { display:grid; grid-template-columns:200px 1fr; gap:48px; align-items:center; }
+    .founder-photo-wrap { position:relative; width:100%; max-width:200px; margin:0 auto; }
+    .founder-photo { display:block; width:100%; height:auto; object-fit:contain; border-radius:12px; box-shadow:0 10px 28px rgba(20,60,65,.10); position:relative; z-index:1; }
+    .founder-photo-wrap:before { content:none; }
     .about-band h2 { color:var(--navy); margin-top:10px; }.about-band p { color:#526D70; margin:0 0 15px; }
     .founder-role { color:#009F9A !important; font-weight:700; margin-bottom:20px !important; }
     .founder-link { display:inline-flex; margin-top:8px; color:#007F7B; font-weight:700; border-bottom:1px solid #56D8C7; padding-bottom:3px; }
@@ -91,11 +91,11 @@
     footer { background:white; padding:25px 0; border-top:1px solid var(--line); }
     .footer-row { display:flex; justify-content:space-between; align-items:center; color:#8290a5; font-size:12px; }
     .footer-brand { font:800 19px Manrope; color:var(--navy); }.footer-brand span {color:var(--blue);}
-    @media(max-width:900px) { .hero-grid{gap:20px}.steps{grid-template-columns:repeat(2,1fr)} }
+    @media(max-width:900px) { .hero-grid{gap:24px}.about-grid{grid-template-columns:240px 1fr;gap:34px}.steps{grid-template-columns:repeat(2,1fr)} }
     @media(max-width:640px) {
       .wrap{width:min(100% - 34px,1120px)} .nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:17px;right:17px;background:white;padding:20px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:17px;z-index:5}.navlinks.open{display:flex}
-      .hero{padding:58px 0 62px}.hero-grid{grid-template-columns:1fr}.hero-copy{font-size:16px}.visual{min-height:230px;margin-top:5px}.hero-origami{width:112%;margin-left:-6%;max-height:none}
-      section{padding:65px 0}.steps,.about-grid{grid-template-columns:1fr}.capability-row{grid-template-columns:42px 1fr 20px;gap:12px}.cap-number{font-size:20px}.about-grid{gap:28px}.about-intro{margin-bottom:42px}.founder-section{padding-top:38px}.contact-box{padding:27px;display:block}.contact-box .btn{margin-top:22px}.footer-row{gap:10px;flex-direction:column;align-items:flex-start}
+      .hero{padding:58px 0 62px}.hero-grid{grid-template-columns:1fr}.hero-copy{font-size:16px}.visual{min-height:0;margin-top:5px}.hero-origami{width:100%;max-width:560px}
+      section{padding:65px 0}.steps,.about-grid,.capability-list{grid-template-columns:1fr}.capability-row{min-height:0;padding:23px}.cap-number{font-size:13px}.about-grid{gap:28px}.founder-photo-wrap{max-width:200px}.about-intro{margin-bottom:42px}.founder-section{padding-top:38px}.contact-box{padding:27px;display:block}.contact-box .btn{margin-top:22px}.footer-row{gap:10px;flex-direction:column;align-items:flex-start}
     }
   </style>
 </head>
@@ -125,7 +125,7 @@
           </div>
         </div>
         <div class="visual">
-          <img class="hero-origami" src="assets/origami-hero.png" alt="Origami crane over layered aqua and ivory paper waves">
+          <img class="hero-origami" src="assets/origami-hero-transparent.png" alt="Origami crane over layered aqua and ivory paper waves">
         </div>
       </div>
     </section>

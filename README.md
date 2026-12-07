@@ -20,3 +20,7 @@ You can connect a custom domain later. The Google Fonts are loaded online; if un
 ## Notes
 - The project examples are intentionally generalized; add client names or quantified outcomes only where you have permission and verified evidence.
 - The contact link uses `mailto:`. It opens the visitor's email application; it is not a backend contact form.
+
+
+## Version 3 update
+The refreshed version leads with Data Engineering & DataOps, Data Platforms & Governance, Data Science & AI, and MarTech & Marketing Intelligence. The project showcase is reorganized around connected solution areas and uses anonymized project descriptions. The visual palette is aqua-forward with deep teal and soft mint accents.

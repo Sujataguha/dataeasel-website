@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="DataEasel helps businesses solve complex challenges through data strategy, advanced analytics and AI-powered intelligence.">
-  <meta name="theme-color" content="#101d35">
+  <meta name="theme-color" content="#123B42">
   <title>DataEasel | Data. Intelligence. Impact.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --navy: #101d35; --blue: #2864e8; --blue2: #5d8cff;
-      --ink: #18243a; --muted: #68758a; --line: #e7ebf2;
-      --paper: #fbfcfe; --pale: #edf3ff; --white: #fff;
+      --navy: #123B42; --blue: #00A6A6; --blue2: #56D8C7;
+      --ink: #18363A; --muted: #627A7C; --line: #DCEBE8;
+      --paper: #F8FCFA; --pale: #E4F8F5; --white: #fff;
       --shadow: 0 20px 60px rgba(20,42,82,.10);
     }
     * { box-sizing: border-box; }
@@ -28,7 +28,7 @@
     .navlinks a:hover { color: var(--blue); }
     .nav-cta, .btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 700; transition: .2s ease; }
     .nav-cta { padding: 11px 17px; background: var(--navy); color: white; }
-    .nav-cta:hover, .btn-primary:hover { background: #203b69; transform: translateY(-1px); }
+    .nav-cta:hover, .btn-primary:hover { background: #176B68; transform: translateY(-1px); }
     .menu { display:none; border:0; background:none; color:var(--navy); font-size:25px; }
     .hero { padding: 88px 0 94px; overflow:hidden; position:relative; }
     .hero-grid { display:grid; grid-template-columns: 1.05fr .95fr; gap:56px; align-items:center; }
@@ -43,10 +43,10 @@
     .btn-secondary { border:1px solid #d8dfeb; color:var(--navy); background:white; }
     .btn-secondary:hover { border-color:var(--blue); color:var(--blue); }
     .visual { min-height:390px; position:relative; display:grid; place-items:center; }
-    .orb { width:310px; height:310px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff 0 5%,#dce8ff 25%,#8eb1ff 58%,#2864e8 100%); box-shadow:inset -18px -22px 40px rgba(16,29,53,.14),0 35px 70px rgba(40,100,232,.20); position:relative; }
-    .orb:before,.orb:after { content:""; position:absolute; border:1px solid rgba(40,100,232,.24); border-radius:50%; inset:-35px; transform:rotate(-25deg) scaleY(.48); }
-    .orb:after { inset:-65px; transform:rotate(38deg) scaleY(.5); border-color:rgba(40,100,232,.16); }
-    .orbit-dot { position:absolute; width:13px;height:13px;border-radius:50%;background:#2864e8; box-shadow:0 0 0 7px rgba(40,100,232,.10); }
+    .orb { width:310px; height:310px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff 0 5%,#D9F5EF 25%,#69D8C8 58%,#00A6A6 100%); box-shadow:inset -18px -22px 40px rgba(16,29,53,.14),0 35px 70px rgba(0,166,166,.20); position:relative; }
+    .orb:before,.orb:after { content:""; position:absolute; border:1px solid rgba(0,166,166,.24); border-radius:50%; inset:-35px; transform:rotate(-25deg) scaleY(.48); }
+    .orb:after { inset:-65px; transform:rotate(38deg) scaleY(.5); border-color:rgba(0,166,166,.17); }
+    .orbit-dot { position:absolute; width:13px;height:13px;border-radius:50%;background:#00A6A6; box-shadow:0 0 0 7px rgba(0,166,166,.12); }
     .dot-a { top:54px; right:55px; }.dot-b { bottom:60px; left:45px; background:#6e9aff; }
     .float-card { position:absolute; background:rgba(255,255,255,.92); border:1px solid #edf1f8; box-shadow:var(--shadow); border-radius:13px; padding:13px 16px; font-size:12px; color:#617089; backdrop-filter:blur(8px); }
     .float-card strong { display:block; color:var(--navy); font:700 15px Manrope; }
@@ -62,12 +62,12 @@
     .icon { width:43px;height:43px;display:grid;place-items:center;border-radius:11px;background:var(--pale);color:var(--blue);font-size:21px;margin-bottom:22px; }
     h3 { font-size:18px; letter-spacing:-.4px; margin:0 0 10px; }
     .cap-card p { font-size:13px; color:var(--muted); margin:0; }
-    .work { background:#f5f7fb; }
+    .work { background:#F0F8F6; }
     .work-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
     .work-card { background:white; border:1px solid var(--line); border-radius:13px; overflow:hidden; }
     .work-art { height:145px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#eaf1ff,#d7e4ff); position:relative; overflow:hidden; }
-    .work-art:before { content:""; position:absolute; width:190px;height:190px;border:1px solid rgba(40,100,232,.23);border-radius:50%; }
-    .work-art:after { content:""; position:absolute; width:120px;height:120px;border:1px solid rgba(40,100,232,.25);border-radius:50%; transform:translate(34px,-18px); }
+    .work-art:before { content:""; position:absolute; width:190px;height:190px;border:1px solid rgba(0,166,166,.24);border-radius:50%; }
+    .work-art:after { content:""; position:absolute; width:120px;height:120px;border:1px solid rgba(0,166,166,.26);border-radius:50%; transform:translate(34px,-18px); }
     .art-symbol { font-size:38px; color:var(--blue); z-index:1; font-weight:700; }
     .work-body { padding:21px; }.work-body p { margin:0;color:var(--muted);font-size:13px; }
     .work-body h3 { margin-bottom:8px; }
@@ -82,7 +82,7 @@
     .proof { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
     .proof-item { border:1px solid rgba(255,255,255,.17); border-radius:12px; padding:18px; }
     .proof-item strong { display:block; font:800 26px Manrope; color:white; }.proof-item span { color:#b8c7dc; font-size:12px; }
-    .contact { background:#f5f7fb; }
+    .contact { background:#F0F8F6; }
     .contact-box { background:white; border:1px solid var(--line); border-radius:18px; padding:42px; display:flex; justify-content:space-between; align-items:center; gap:35px; }
     .contact-box h2 { margin:8px 0 12px; }.contact-box p { color:var(--muted); margin:0; max-width:560px; }
     footer { background:white; padding:25px 0; border-top:1px solid var(--line); }
@@ -112,9 +112,9 @@
     <section class="hero" id="home">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">Data · Intelligence · Impact</div>
-          <h1>Turning data into intelligence. <span>Intelligence into impact.</span></h1>
-          <p class="hero-copy">We help businesses solve complex challenges through data strategy, advanced analytics and AI-powered intelligence.</p>
+          <div class="eyebrow">Data Engineering · DataOps · Data Science · MarTech</div>
+          <h1>Building better data foundations. <span>Unlocking business intelligence.</span></h1>
+          <p class="hero-copy">DataEasel helps businesses design, modernize and operationalize data platforms—and turn trusted data into analytics, AI and measurable business outcomes.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#capabilities">Explore what we do <span aria-hidden="true">&nbsp;→</span></a>
             <a class="btn btn-secondary" href="#contact">Discuss a business challenge</a>
@@ -132,14 +132,14 @@
       <div class="wrap">
         <div class="section-head">
           <div class="eyebrow">Our capabilities</div>
-          <h2>Bringing strategy, data and technology together.</h2>
-          <p>From building trusted data foundations to creating intelligent solutions, we connect the dots between business questions and measurable outcomes.</p>
+          <h2>From dependable data foundations to intelligent business outcomes.</h2>
+          <p>We work across the data lifecycle: engineering and operating reliable platforms, applying data science, and activating insights through marketing technology and business intelligence.</p>
         </div>
         <div class="cards">
-          <article class="cap-card"><div class="icon">▤</div><h3>Data Strategy & Engineering</h3><p>Data architecture, platform modernization, integration, engineering, quality and governance.</p></article>
-          <article class="cap-card"><div class="icon">✳</div><h3>AI & Intelligent Systems</h3><p>Generative AI, retrieval-augmented applications, predictive intelligence and AI-enabled workflows.</p></article>
-          <article class="cap-card"><div class="icon">⌁</div><h3>Advanced Analytics</h3><p>Business intelligence, forecasting, customer analytics, optimization and decision support.</p></article>
-          <article class="cap-card"><div class="icon">◎</div><h3>Marketing & Growth Intelligence</h3><p>Marketing effectiveness, attribution, segmentation, personalization and customer growth strategy.</p></article>
+          <article class="cap-card"><div class="icon">▤</div><h3>Data Engineering & DataOps</h3><p>Scalable ELT/ETL pipelines, orchestration, automation, pipeline monitoring, data quality, observability and reliable data operations.</p></article>
+          <article class="cap-card"><div class="icon">◫</div><h3>Data Platforms & Governance</h3><p>Cloud data architecture, platform modernization, data modeling, integration, metadata, lineage, access controls and trusted data products.</p></article>
+          <article class="cap-card"><div class="icon">⌁</div><h3>Data Science & AI</h3><p>Predictive modeling, forecasting, segmentation, optimization, NLP, GenAI and intelligent decision-support applications.</p></article>
+          <article class="cap-card"><div class="icon">◎</div><h3>MarTech & Marketing Intelligence</h3><p>Customer data platforms, multi-touch attribution, marketing mix modeling, campaign analytics, experimentation and personalization.</p></article>
         </div>
       </div>
     </section>
@@ -148,16 +148,16 @@
       <div class="wrap">
         <div class="section-head">
           <div class="eyebrow">Selected work</div>
-          <h2>Solving meaningful business problems.</h2>
-          <p>A snapshot of the challenges and solution areas we work across.</p>
+          <h2>Connecting data engineering, data science and marketing technology.</h2>
+          <p>A selection of the platforms, analytical solutions and business capabilities represented in our work.</p>
         </div>
         <div class="work-grid">
-          <article class="work-card"><div class="work-art"><span class="art-symbol">◉</span></div><div class="work-body"><h3>Content Intelligence</h3><p>Using data and personalization to improve content discovery and audience engagement.</p></div></article>
-          <article class="work-card"><div class="work-art"><span class="art-symbol">⌁</span></div><div class="work-body"><h3>Marketing Effectiveness</h3><p>Connecting marketing investment to outcomes through measurement and optimization.</p></div></article>
-          <article class="work-card"><div class="work-art"><span class="art-symbol">▦</span></div><div class="work-body"><h3>Customer Data Platforms</h3><p>Creating connected customer views to support smarter engagement and activation.</p></div></article>
-          <article class="work-card"><div class="work-art"><span class="art-symbol">↗</span></div><div class="work-body"><h3>Demand Forecasting</h3><p>Applying analytical models to strengthen planning and operational decisions.</p></div></article>
-          <article class="work-card"><div class="work-art"><span class="art-symbol">⌘</span></div><div class="work-body"><h3>Data Modernization</h3><p>Designing scalable data foundations that make information more accessible and useful.</p></div></article>
-          <article class="work-card"><div class="work-art"><span class="art-symbol">✳</span></div><div class="work-body"><h3>AI-powered Intelligence</h3><p>Turning business information into useful insights with intelligent applications.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">▦</span></div><div class="work-body"><div class="eyebrow">DATA ENGINEERING · DATAOPS</div><h3>Enterprise Data Platform Modernization</h3><p>Modernized fragmented data environments with automated ingestion, transformation, quality controls, governance and reusable data pipelines.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">⇄</span></div><div class="work-body"><div class="eyebrow">DATA INTEGRATION · CDP</div><h3>Unified Customer Data Platform</h3><p>Connected 25+ source systems through governed ELT pipelines and a master customer schema to support retention, promotions and sales analytics.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">↗</span></div><div class="work-body"><div class="eyebrow">DATA SCIENCE · FORECASTING</div><h3>Self-Service Predictive Intelligence</h3><p>Built an automated forecasting platform with model comparison, governed access and business-user workflows—reducing forecast turnaround by 70%.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">⌘</span></div><div class="work-body"><div class="eyebrow">BI · DATA OPERATIONS</div><h3>Enterprise Reporting & Single Source of Truth</h3><p>Unified operational systems into a governed analytics layer, reducing manual reporting effort by 97% and improving leadership visibility.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">◎</span></div><div class="work-body"><div class="eyebrow">MARTECH · MEASUREMENT</div><h3>Marketing Effectiveness & Budget Optimization</h3><p>Applied marketing mix modeling, attribution and scenario optimization to improve investment allocation across a $50M marketing budget.</p></div></article>
+          <article class="work-card"><div class="work-art"><span class="art-symbol">✳</span></div><div class="work-body"><div class="eyebrow">AI · CUSTOMER INTELLIGENCE</div><h3>Customer Analytics & Personalization</h3><p>Combined behavioral analytics, segmentation, propensity modeling and intelligent recommendations to improve targeting, engagement and retention.</p></div></article>
         </div>
       </div>
     </section>
@@ -180,12 +180,12 @@
 
     <section class="about-band" id="about">
       <div class="wrap about-grid">
-        <div><div class="eyebrow" style="color:#8fb2ff">About DataEasel</div><h2>Independent thinking. Enterprise experience. Practical outcomes.</h2><p>DataEasel is a data, analytics and AI consulting practice helping organizations make better decisions and build smarter capabilities. We bring together business understanding, analytical depth and technology execution to solve problems that matter.</p></div>
+        <div><div class="eyebrow" style="color:#8fb2ff">About DataEasel</div><h2>Independent thinking. Enterprise experience. Practical outcomes.</h2><p>DataEasel is an independent data and technology consulting practice helping organizations build dependable data foundations and turn them into business value. Our work spans data engineering, DataOps, platform architecture, data science, AI and MarTech—bringing strategy, solution design and delivery together.</p></div>
         <div class="proof">
           <div class="proof-item"><strong>18+</strong><span>Years of industry experience</span></div>
-          <div class="proof-item"><strong>250+</strong><span>Experiments led across digital properties</span></div>
-          <div class="proof-item"><strong>Global</strong><span>Enterprise and cross-market experience</span></div>
-          <div class="proof-item"><strong>End-to-end</strong><span>Strategy through implementation</span></div>
+          <div class="proof-item"><strong>50+</strong><span>Professionals led across data and AI delivery</span></div>
+          <div class="proof-item"><strong>$27M</strong><span>Data, analytics and AI portfolio leadership</span></div>
+          <div class="proof-item"><strong>End-to-end</strong><span>Architecture, engineering and business adoption</span></div>
         </div>
       </div>
     </section>
